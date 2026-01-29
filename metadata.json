@@ -1,0 +1,8 @@
+{
+  "name": "HSE Smart Audit - Professional Industrial Platform",
+  "description": "A high-fidelity HSE (Health, Safety, Environment) audit application designed for industrial field work, featuring multi-sector templates, custom audit builders, and offline-ready reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
